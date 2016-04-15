@@ -1,2 +1,1 @@
-Welcome to the git-tutorial wiki!
-nihao a 
+Welcome to the Android wiki!
